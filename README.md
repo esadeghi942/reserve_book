@@ -30,8 +30,8 @@ php artisan db:seed
 | متد  | Route         | پارامترها              | توضیح |
 |------|---------------|------------------------|-------|
 | POST | `/api/reserve`| `user_id`, `barcode`   | رزرو کتاب با بارکد مشخص |
-| POST | `/api/return` | `user_id`, `barcode`   | بازگرداندن کتاب با بارکد مشخص |
-| POST | `/api/renew`  | `user_id`, `barcode`   | تمدید کتاب به مدت ۷ روز بعد از الان |
+| POST | `/api/return` |  `barcode`   | بازگرداندن کتاب با بارکد مشخص |
+| POST | `/api/renew`  |  `barcode`   | تمدید کتاب به مدت ۷ روز بعد از الان |
 
 ---
 
